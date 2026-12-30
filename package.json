@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chenyuegu/dsh-prompt-optimizer.git"
+    "url": "git+https://github.com/chenyuegu/dsh-prompt-atelier.git"
   },
-  "homepage": "https://github.com/chenyuegu/dsh-prompt-optimizer#readme",
+  "homepage": "https://github.com/chenyuegu/dsh-prompt-atelier#readme",
   "bugs": {
-    "url": "https://github.com/chenyuegu/dsh-prompt-optimizer/issues"
+    "url": "https://github.com/chenyuegu/dsh-prompt-atelier/issues"
   },
   "keywords": [
     "dsh",

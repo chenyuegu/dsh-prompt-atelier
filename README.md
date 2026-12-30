@@ -106,7 +106,7 @@ Host 侧文件分工：
 以桌面端 profile `desktop` 为例：
 
 ```powershell
-dsh plugin --profile desktop add github:chenyuegu/dsh-prompt-optimizer
+dsh plugin --profile desktop add github:chenyuegu/dsh-prompt-atelier
 ```
 
 Web 版把 `desktop` 换成 `web`；其他 profile 填对应的 profile 名称。
@@ -116,7 +116,7 @@ Web 版把 `desktop` 换成 `web`；其他 profile 填对应的 profile 名称�
 打开 **Plugins（插件）→ Add plugin（添加插件）**，在输入框填入：
 
 ```text
-github:chenyuegu/dsh-prompt-optimizer
+github:chenyuegu/dsh-prompt-atelier
 ```
 
 然后安装并启用。也可以直接填入该仓库的 Git 地址，或本机插件目录的绝对路径。安装后若未自动启用，在 Plugins 中打开它。
