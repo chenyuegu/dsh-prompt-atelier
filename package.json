@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-optimizer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "位于输入框工具行的提示词优化器：读取草稿与会话上下文，调用模型改写成更适合 AI agent 执行的提示词，并原地回填。",
   "license": "MIT",
@@ -31,7 +31,7 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.2-rc.1"
   },
   "files": [
     "index.js",
@@ -56,7 +56,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.1",
     "@deepseek-ai/schemastery": "^3.18.1"
   }
 }
