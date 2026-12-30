@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import { appendOutcome, appendRun, clearHistory, computeStats, digest, exportHistory, foldRuns, historyPath, readEntries, summarize } from './history.js'
 import z from '@deepseek-ai/schemastery'
 
-export const name = 'dsh-prompt-optimizer'
+export const name = 'dsh-prompt-atelier'
 
 /** llm / sessions 是核心；workingDirectory 只在拼项目信息时用，缺失时降级。 */
 export const inject = ['llm', 'sessions', 'agentDefaultModel', 'webServer']

@@ -1,4 +1,4 @@
-# dsh-prompt-optimizer
+# Prompt Atelier（dsh-prompt-atelier）
 
 DSH（DeepSeek Harness）插件：在聊天输入框工具行加一个按钮，把当前草稿结合会话上下文改写成更适合 AI agent 执行、更健壮的提示词，并**原地回填**到输入框；另带一个设置页（设置 ▸ 提示词优化），模型、上下文、触发方式、优化器提示词全部可调、保存即生效。
 
@@ -125,7 +125,7 @@ github:chenyuegu/dsh-prompt-optimizer
 
 ## 卸载
 
-在 **Plugins（插件）→ 已安装插件** 中移除 `dsh-prompt-optimizer`。
+在 **Plugins（插件）→ 已安装插件** 中移除 `dsh-prompt-atelier`。
 
 如需连设置和历史一起清掉，再删除 `~/.dsh/dsh-prompt-optimizer/`。
 

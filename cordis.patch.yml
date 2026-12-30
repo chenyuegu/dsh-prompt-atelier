@@ -1,6 +1,6 @@
 - insert:
     - id: prompt-optimizer
-      name: dsh-prompt-optimizer
+      name: dsh-prompt-atelier
       config:
         enabled: true
         provider: ''
