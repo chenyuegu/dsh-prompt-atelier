@@ -535,12 +535,12 @@ export const apply = (ctx, config) => {
     }
   }
 
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: CONFIG_PATH, handler: onConfig }), 'prompt-optimizer: config route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: SETTINGS_PATH, handler: onSettings }), 'prompt-optimizer: settings route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: OPTIMIZE_PATH, handler: onOptimize }), 'prompt-optimizer: optimize route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_PATH, handler: onHistory }), 'prompt-optimizer: history route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_ITEM_PATH, handler: onHistoryItem }), 'prompt-optimizer: history item route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_OUTCOME_PATH, handler: onHistoryOutcome }), 'prompt-optimizer: history outcome route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_ANALYZE_PATH, handler: onHistoryAnalyze }), 'prompt-optimizer: history analyze route')
-  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_EXPORT_PATH, handler: onHistoryExport }), 'prompt-optimizer: history export route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: CONFIG_PATH, handler: onConfig, auth: 'required' }), 'prompt-optimizer: config route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: SETTINGS_PATH, handler: onSettings, auth: 'required' }), 'prompt-optimizer: settings route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: OPTIMIZE_PATH, handler: onOptimize, auth: 'required' }), 'prompt-optimizer: optimize route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_PATH, handler: onHistory, auth: 'required' }), 'prompt-optimizer: history route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_ITEM_PATH, handler: onHistoryItem, auth: 'required' }), 'prompt-optimizer: history item route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_OUTCOME_PATH, handler: onHistoryOutcome, auth: 'required' }), 'prompt-optimizer: history outcome route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_ANALYZE_PATH, handler: onHistoryAnalyze, auth: 'required' }), 'prompt-optimizer: history analyze route')
+  ctx.effect(() => ctx.webServer.register({ kind: 'exact', path: HISTORY_EXPORT_PATH, handler: onHistoryExport, auth: 'required' }), 'prompt-optimizer: history export route')
 }
